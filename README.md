@@ -4,7 +4,7 @@
 
 - 🎓 M.S. Social Policy & Data Analytics, **University of Pennsylvania** (Dec 2026) · B.A. Economics & Psychology, **NYU**
 - 🏭 Global Operations Excellence intern at an automotive-interiors supplier. I build BI, automation and internal tools used by plant and regional management in Europe and the US.
-- 🔎 Looking for **data / policy / business analyst** roles starting January 2027
+- 🔎 Looking for **data / policy / business analyst** roles starting February 2027
 
 ---
 
@@ -21,7 +21,7 @@
 | [**parts-transfer-marketplace**](https://github.com/Tuanyatuanya/parts-transfer-marketplace) | Internal platform that matches surplus inventory at one plant to shortages at another, with a 9-stage approval workflow. *(sanitized)* | Streamlit · pandas · SQLite |
 | [**inventory-parameter-audit**](https://github.com/Tuanyatuanya/inventory-parameter-audit) | Rule engine that audits safety stock, safety time and transport days, and exports a red-flagged Excel report for planners. *(sanitized)* | pandas · openpyxl · Tkinter |
 | [**plant-flow-html-builder**](https://github.com/Tuanyatuanya/plant-flow-html-builder) | AI-agent workflow that turns a floor-plan image into an interactive, validated material-flow map. *(fictional demo plants)* | Python · SVG · JavaScript |
-| [**mini-erp-system**](https://github.com/Tuanyatuanya/mini-erp-system) | Full-stack manufacturing ERP with items and BOMs, production plans, an inventory ledger, Excel I/O and a dashboard. | FastAPI · React · TypeScript · PostgreSQL |
+| [**mini-erp-system**](https://github.com/Tuanyatuanya/mini-erp-system) | Full-stack manufacturing ERP: multi-level MRP with lot sizing and exception messages, purchasing, BOM backflush, OEE by work center and a ledger-based inventory. (fictional demo plant) | FastAPI · React · TypeScript · PostgreSQL |
 
 ### Toolkit
 **Analysis:** Python (pandas, scikit-learn, XGBoost) · R · SQL · Stata · Excel
