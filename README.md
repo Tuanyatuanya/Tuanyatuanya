@@ -24,10 +24,10 @@
 | [**mini-erp-system**](https://github.com/Tuanyatuanya/mini-erp-system) | Full-stack manufacturing ERP: multi-level MRP with lot sizing and exception messages, purchasing, BOM backflush, OEE by work center and a ledger-based inventory. (fictional demo plant) | FastAPI · React · TypeScript · PostgreSQL |
 
 ### Toolkit
-**Analysis:** Python (pandas, scikit-learn, XGBoost) · R · SQL · Stata · Excel
-**BI & visualization:** Power BI · Tableau · matplotlib / seaborn · ArcGIS
-**Methods:** regression & causal inference (DiD, triple-differences) · A/B testing · permutation testing · churn & predictive modeling · data quality & governance
-**Building:** Streamlit · FastAPI · Microsoft Copilot Studio · Git
+- **Analysis:** Python (pandas, scikit-learn, XGBoost) · R · SQL · Stata · Excel
+- **BI & visualization:** Power BI · Tableau · matplotlib / seaborn · ArcGIS
+- **Methods:** regression & causal inference (DiD, triple-differences) · A/B testing · permutation testing · churn & predictive modeling · data quality & governance
+- **Building:** Streamlit · FastAPI · Microsoft Copilot Studio · Git
 
 ### Interests
 Education equity · labor markets · public finance & tax policy · program evaluation · responsible AI
